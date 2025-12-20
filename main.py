@@ -2,8 +2,8 @@ import streamlit as st
 import pickle
 
 # Load data
-# movies = pickle.load(open('movies.pkl', 'rb'))
-# similarity = pickle.load(open('similarity.pkl', 'rb'))
+movies = pickle.load(open('movies.pkl', 'rb'))
+similarity = pickle.load(open('similarity.pkl', 'rb'))
 
 st.set_page_config(page_title="Movie Recommendation System", layout="centered")
 
